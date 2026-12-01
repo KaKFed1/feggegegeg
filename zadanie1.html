@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8">
+    <title></title>
+  </head>
+  <body>
+    <script>
+    var ludzi = Number(prompt("Podaj liczbe podrozujacych: "));
+    var km =  Number(prompt("Podaj dlugosc podrozy: "));
+    if(km>200){
+var os = 0.3*km;
+var caly = 0.3*ludzi*km;
+ document.write("Za osobe zaplacisz: "+os+"zl " +"a za grupe: "+ caly+"zl");
+    }else if(km>100){
+var os = 0.35*km;
+var caly = 0.35*ludzi*km;
+ document.write("Za osobe zaplacisz: "+os+"zl " +"a za grupe: "+ caly+"zl");
+    }else if(km>50){
+var os = 0.4*km;
+var caly = 0.40*ludzi*km;
+ document.write("Za osobe zaplacisz: "+os+"zl " +"a za grupe: "+ caly+"zl");
+    }else if(km>0){
+var os = 0.50*km;
+var caly = 0.50*ludzi*km;
+ document.write("Za osobe zaplacisz: "+os+"zl " +"a za grupe: "+ caly+"zl");
+    }else {
+        document.write("Podales ujemna liczbe km!!!! ");
+    }
+
+
+    </script>
+  </body>
+</html>
